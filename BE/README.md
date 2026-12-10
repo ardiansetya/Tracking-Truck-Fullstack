@@ -1,11 +1,21 @@
 # Truck Management System - GPS Monitoring
 
+## Setup
+
+Secrets are read from environment variables, not committed to the repo. Copy the template and fill in your own values:
+
+```bash
+cp .env.example .env
+```
+
+Required: `DB_USER`, `DB_PASS`, `MYSQL_ROOT_PASSWORD`, `JWT_SECRET`, `LOCATIONIQ_API_KEY`.
+
 ```bash
 docker-compose up -d --build
 ````
 
 ```bash
-docker exec -i mysql-db mysql -u korie -pkorie123 truck_management < seedingCity.sql
+docker exec -i mysql-db mysql -u "$DB_USER" -p"$DB_PASS" truck_management < seedingCity.sql
 ```
 
 

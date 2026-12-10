@@ -1,4 +1,4 @@
-@TOKEN=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJidW5kZXJlc3MiLCJpYXQiOjE3NzMxNDM2MTMsImV4cCI6MTc3MzE0MzYyM30.4KjedfJJPyymi203mHecGBlDUkJZrCOsH503bHcQYMQ
+@TOKEN=<paste-your-token-here>
 
 
 ### login request to example server
@@ -39,7 +39,7 @@ Content-Type: application/json
 Accept: application/json
 
 {
-  "refresh_token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJidW5kZXJlc3MiLCJpYXQiOjE3NTMwMTU1MjcsImV4cCI6MTc1MzAxNjQyN30.lL79wpVOzDExbB9AD7YteTUM1CQMm0sypMMR2RUfZ7M"
+  "refresh_token": "<paste-your-token-here>"
 }
 
 

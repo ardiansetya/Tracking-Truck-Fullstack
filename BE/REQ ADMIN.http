@@ -1,5 +1,5 @@
 
-@TOKEN_ADMIN=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbmFwcCIsImlhdCI6MTc3MzE0NDYyMSwiZXhwIjoxNzczMTQ1NTIxfQ.qcPW5kRUaVrqVb1a_FeBRU5Gcr00uQtkyNMlis5-FJk
+@TOKEN_ADMIN=<paste-your-token-here>
 
 ### login for admin
 POST http://localhost:8080/auth/login

@@ -1,5 +1,5 @@
 
-@TOKEN=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkcml2ZXJhbmRpIiwiaWF0IjoxNzczMTQzMzUwLCJleHAiOjE3NzMxNDMzNjB9.QOM3e_FOzBnivHsn9SFWv8mq74Zu88nYo9-z3VdXNaY
+@TOKEN=<paste-your-token-here>
 
 ### login request to example server
 POST http://localhost:8080/auth/login

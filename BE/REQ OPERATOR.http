@@ -1,4 +1,4 @@
-@TOKEN_OPERATOR=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtb2RlcmF0b3JidWRpIiwiaWF0IjoxNzczMTQ0NTEyLCJleHAiOjE3NzMxNDU0MTJ9.hKba00pc8JAi9YvRs3vNfj2InM6EuYtHXP4OIR_bpTA
+@TOKEN_OPERATOR=<paste-your-token-here>
 
 ### login request to example server
 POST http://localhost:8080/auth/login

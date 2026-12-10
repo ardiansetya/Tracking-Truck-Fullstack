@@ -35,7 +35,7 @@ public class SecurityConfig {
                                 "/configuration/ui",
                                 "/configuration/security",
                                 "/webjars/**",
-                                "/actuator/**"
+                                "/actuator/health", "/actuator/info"
                         ).permitAll()
                         .requestMatchers("/api/**").authenticated() // API endpoints butuh auth
                         .anyRequest().authenticated()) // Yang lain bebas
